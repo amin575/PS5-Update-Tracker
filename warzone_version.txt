@@ -1,7 +1,7 @@
 {
-  "version": "01.112.000",
-  "import_date": "2026-11-10 20:20:04",
-  "size": "27.6 GB",
-  "firmware": "14.20.00.07",
-  "notification_date": "2026-11-11"
+  "version": "01.113.000",
+  "import_date": "2026-12-02 20:05:07",
+  "size": "28.1 GB",
+  "firmware": "14.23.00.00",
+  "notification_date": "2026-12-03"
 }
