@@ -1,7 +1,5 @@
-🎮 WARZONE PS5
-
 Version: 01.113.000
 Size: 28.1 GB
 Required Firmware: 14.23.00.00
-Patch Added: 2026-12-02 20:05:07
-Last Notification Date: 2026-12-03
+Import Date: 2026-12-02 20:05:07
+Source Updated: Last updated 1 day ago
