@@ -1,2 +1,8 @@
-Version: 01.000.228
-Size: 74.2 GB
+🎮 FORTNITE PS5
+
+Fortnite Version: 44.00
+PS5 Version: 01.000.241
+Update Size: 76.9 GB
+Last Notification Date: 2026-12-11
+Last Checked: 2026-12-11 00:15:50
+Source: ProsperoPatches
