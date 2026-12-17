@@ -1,6 +1,6 @@
 {
   "game_version": "44.00",
-  "ps5_version": "01.000.241",
-  "size": "76.9 GB",
-  "notification_date": "2026-12-11"
+  "ps5_version": "01.000.242",
+  "size": "80.4 GB",
+  "notification_date": "2026-12-17"
 }
