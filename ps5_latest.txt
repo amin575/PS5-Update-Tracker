@@ -1,3 +1,4 @@
 Version: 26.08-14.42.00.01-00.00.00.0.1
-Release Date: 2026-12-10
+Short Version: 14.42.00.00
 Size: 1.18 GB
+Size Bytes: 1266327552
